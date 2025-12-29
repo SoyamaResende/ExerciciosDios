@@ -1,5 +1,4 @@
 import java.util.Scanner;
-
 public class Exercicio14_Numero_Par_Impar {
     public static void main(String[] args) {
 
